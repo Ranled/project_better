@@ -1,4 +1,4 @@
-# BETTER — Daily Schedule, Routine & Streak
+# Project: BETTER — Daily Schedule, Routine & Streak
 
 **by Raian Lee D. Vallejo** · Android Package: `com.raianvallejo.projectbetter`
 

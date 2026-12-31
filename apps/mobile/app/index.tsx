@@ -329,7 +329,12 @@ export default function BetterOnePageScreen() {
               {getGreeting(now)} · {formatReadableDate(todayKey)}
             </Text>
             <View style={styles.brandTitleRow}>
-              <Text style={styles.brandHeading} numberOfLines={1}>
+              <Text
+                style={styles.brandHeading}
+                numberOfLines={1}
+                adjustsFontSizeToFit
+                minimumFontScale={0.78}
+              >
                 {state.settings.userName}
               </Text>
               <View style={styles.headerStreakChip}>
@@ -925,10 +930,11 @@ const styles = StyleSheet.create({
     gap: 8,
   },
   brandHeading: {
-    fontSize: 28,
+    flexShrink: 1,
+    fontSize: 23,
     fontWeight: '900',
     color: BETTER_COLORS.navy,
-    letterSpacing: -0.8,
+    letterSpacing: -0.7,
   },
   headerStreakChip: {
     flexDirection: 'row',

@@ -21,7 +21,10 @@ export async function loadBetterState(): Promise<BetterState> {
         : {},
       bestStreak: typeof parsed.bestStreak === 'number' ? parsed.bestStreak : 0,
       settings: {
-        userName: parsed.settings?.userName || fallback.settings.userName,
+        userName:
+          parsed.settings?.userName && parsed.settings.userName !== 'BETTER'
+            ? parsed.settings.userName
+            : fallback.settings.userName,
         streakThresholdPct:
           typeof parsed.settings?.streakThresholdPct === 'number'
             ? parsed.settings.streakThresholdPct

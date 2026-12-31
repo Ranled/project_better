@@ -1,6 +1,6 @@
 # BETTER — Complete Google Play Store Shipping Guide
 
-**App Name:** BETTER  
+**App Name:** Project: BETTER  
 **Package Name (Application ID):** `com.raianvallejo.projectbetter`  
 **Developer:** Raian Lee D. Vallejo  
 **Release Version:** `1.0.0` (`versionCode: 1`)  
@@ -34,11 +34,11 @@ Every required visual asset, video, policy, and signed build is organized in `pl
 
 ## 2. Ready-to-Paste Google Play Store Listing Copy
 
-### App Name (max 30 characters)
+### App Name (max 30 characters — exact: 15 chars)
 ```text
-BETTER: Daily Schedule & Streak
+Project: BETTER
 ```
-*(31 chars — if Play Console trims to 30, use:* **`BETTER — Daily Routine & Streak`** *→ wait, exact ≤30-char pick:* **`BETTER: Daily Routine & Streak`** = 30 chars, or simply **`BETTER: Schedule & Streak`** = 25 chars!)*
+*(Or with subtitle, 30 chars max:* **`Project: BETTER — Daily Streak`** *)*
 
 ### Short Description (max 80 characters — exact: 74 chars)
 ```text
@@ -122,7 +122,7 @@ Google Play Console accepts promo videos via a **YouTube URL** (never direct MP4
 ### Step 4: Create Your App in Play Console
 1. Click **Create app**.
 2. Enter:
-   - **App name:** `BETTER: Schedule & Streak`
+   - **App name:** `Project: BETTER`
    - **Default language:** English (United States)
    - **App or game:** App
    - **Free or paid:** Free

@@ -95,7 +95,7 @@ export function createInitialState(): BetterState {
     completions: {},
     bestStreak: 0,
     settings: {
-      userName: 'BETTER',
+      userName: 'Project: BETTER',
       streakThresholdPct: 50,
       remindersEnabled: false,
     },

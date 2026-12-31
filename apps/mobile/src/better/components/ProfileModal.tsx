@@ -60,7 +60,7 @@ export function ProfileModal({
   const handleSave = () => {
     void hapticSuccess();
     onSave({
-      userName: userName.trim() || 'BETTER',
+      userName: userName.trim() || 'Project: BETTER',
       streakThresholdPct: threshold,
       remindersEnabled: reminders,
     });
@@ -107,7 +107,7 @@ export function ProfileModal({
             <View style={styles.brandBannerInner}>
               <Image source={BETTER_LOGO} style={styles.logo} resizeMode="contain" />
               <View style={styles.brandCopy}>
-                <Text style={styles.brandTitle}>BETTER</Text>
+                <Text style={styles.brandTitle}>Project: BETTER</Text>
                 <Text style={styles.brandSub}>
                   {currentStreak}d active streak · {bestStreak}d best
                 </Text>
@@ -128,7 +128,7 @@ export function ProfileModal({
             <TextInput
               value={userName}
               onChangeText={setUserName}
-              placeholder="BETTER"
+              placeholder="Project: BETTER"
               placeholderTextColor={BETTER_COLORS.inkMuted}
               style={styles.input}
               maxLength={28}

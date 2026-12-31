@@ -17,7 +17,7 @@ Notifications.setNotificationHandler({
 async function ensureChannel(): Promise<void> {
   if (Platform.OS !== 'android') return;
   await Notifications.setNotificationChannelAsync(BETTER_CHANNEL_ID, {
-    name: 'BETTER Daily Routine',
+    name: 'Project: BETTER Daily Routine',
     description: 'Schedule reminders to keep your daily streak alive',
     importance: Notifications.AndroidImportance.DEFAULT,
     vibrationPattern: [0, 160, 100, 160],
@@ -54,7 +54,7 @@ export async function syncBetterNotifications(
       await Notifications.scheduleNotificationAsync({
         identifier: `better-block-${block.id}`,
         content: {
-          title: `BETTER · ${block.title}`,
+          title: `Project: BETTER · ${block.title}`,
           body: `${formatTime12h(block.startTime)} — Stay consistent and keep your streak going.`,
           sound: 'default',
         },
