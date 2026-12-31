@@ -1,0 +1,20 @@
+{
+  "name": "project-better-monorepo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "PROJECT BETTER by Raian Lee D. Vallejo — Personal self-improvement, habit, and goal system",
+  "author": "Raian Lee D. Vallejo",
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "test:core": "npm run test --workspace=@project-better/core",
+    "typecheck:core": "npm run typecheck --workspace=@project-better/core",
+    "typecheck:mobile": "npm run typecheck --workspace=@project-better/mobile",
+    "typecheck": "npm run typecheck:core && npm run typecheck:mobile",
+    "mobile": "npm run start --workspace=@project-better/mobile",
+    "mobile:android": "npm run android --workspace=@project-better/mobile",
+    "mobile:export:android": "npm run export:android --workspace=@project-better/mobile"
+  }
+}

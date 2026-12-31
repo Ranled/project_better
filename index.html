@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BETTER | One-page daily schedule, routine, and streak app for Android</title>
+  <meta name="description" content="BETTER puts your whole-day schedule, repeating routine, and daily streak on one offline Android screen. Built for becoming better every day." />
+  <link rel="icon" type="image/png" href="./site/img/app-icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&family=League+Spartan:wght@700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./site/styles.css" />
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+  <header class="site-nav">
+    <div class="container site-nav-inner">
+      <a class="brand-link" href="./index.html" aria-label="BETTER home">
+        <img class="brand-mark" src="./site/img/better-logo.png" alt="BETTER logo" width="38" height="38" />
+        <span class="wordmark">BETTER</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a class="nav-link nav-link-hide-sm" href="#routine">Routine</a>
+        <a class="nav-link nav-link-hide-sm" href="#streaks">Streaks</a>
+        <a class="nav-link" href="./privacy.html">Privacy</a>
+        <a class="btn-primary" href="#download">Get the app</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="hero-heading">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <h1 id="hero-heading">Become better, one day at a time.</h1>
+          <p class="lead">One offline Android screen for your schedule, routine, and daily streak.</p>
+          <div class="hero-actions">
+            <a class="btn-primary" href="#download">Download on Google Play</a>
+            <a class="text-action" href="./privacy.html">Privacy policy</a>
+          </div>
+        </div>
+
+        <div class="hero-stage">
+          <figure class="device-figure">
+            <div class="device-screen-wrap">
+              <img
+                id="screen-streak"
+                class="device-screen is-active"
+                src="./site/img/screen-home.png"
+                alt="BETTER home view displaying the daily streak card, progress bar, and weekly check-ins"
+                width="540"
+                height="1170"
+                fetchpriority="high"
+              />
+              <img
+                id="screen-timeline"
+                class="device-screen"
+                src="./site/img/screen-schedule.png"
+                alt="BETTER chronological daily schedule highlighting the active time block"
+                width="540"
+                height="1170"
+              />
+              <img
+                id="screen-weekly"
+                class="device-screen"
+                src="./site/img/screen-weekly.png"
+                alt="BETTER weekly consistency ring and Monday through Sunday bar chart"
+                width="540"
+                height="1170"
+              />
+            </div>
+          </figure>
+
+          <div class="stage-tabs" role="tablist" aria-label="App screen views">
+            <button class="stage-tab" type="button" role="tab" aria-selected="true" aria-controls="screen-streak" data-screen="screen-streak">Streak</button>
+            <button class="stage-tab" type="button" role="tab" aria-selected="false" aria-controls="screen-timeline" data-screen="screen-timeline">Schedule</button>
+            <button class="stage-tab" type="button" role="tab" aria-selected="false" aria-controls="screen-weekly" data-screen="screen-weekly">Weekly</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="band-navy" id="routine" aria-labelledby="routine-heading">
+      <div class="container band-navy-grid">
+        <div>
+          <h2 id="routine-heading">One screen replaces five tabs.</h2>
+          <p>Becoming better is built from ordinary hours done on time. Open BETTER at any point in the day to see what is happening now, check it off with one tap, and keep moving.</p>
+        </div>
+
+        <ol class="day-ledger">
+          <li class="day-ledger-row">
+            <span class="day-ledger-time">6:30 AM</span>
+            <div class="day-ledger-body">
+              <h3>Morning anchor</h3>
+              <p>Hydrate, stretch, train, and start your first deep work block before the noise begins.</p>
+            </div>
+          </li>
+          <li class="day-ledger-row">
+            <span class="day-ledger-time">12:30 PM</span>
+            <div class="day-ledger-body">
+              <h3>Midday execution</h3>
+              <p>Step outside for lunch, then move straight into afternoon work while your current block stays highlighted.</p>
+            </div>
+          </li>
+          <li class="day-ledger-row">
+            <span class="day-ledger-time">5:30 PM</span>
+            <div class="day-ledger-body">
+              <h3>Evening close</h3>
+              <p>Finish skill study, wind down without screens, and lock in tomorrow before sleep.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section-split" id="streaks" aria-labelledby="streaks-heading">
+      <div class="container split-grid">
+        <div class="split-media">
+          <figure class="capture-shot">
+            <img
+              src="./site/img/screen-weekly.png"
+              alt="BETTER weekly consistency card with a radial average ring and Monday to Sunday bar chart"
+              width="540"
+              height="1170"
+            />
+          </figure>
+        </div>
+
+        <div class="split-copy">
+          <h2 id="streaks-heading">Streaks built for real life.</h2>
+          <p>Choose how much of your day counts toward keeping your streak alive. Every completed day fills your Monday through Sunday bar chart so momentum stays visible.</p>
+          <ul class="rule-list">
+            <li>
+              <span class="rule-key">1+ task</span>
+              <span class="rule-val">Keep momentum moving on travel or recovery days.</span>
+            </li>
+            <li>
+              <span class="rule-key">50% day</span>
+              <span class="rule-val">Balanced default that rewards finishing at least half your routine.</span>
+            </li>
+            <li>
+              <span class="rule-key">75% to 100%</span>
+              <span class="rule-val">Strict daily standard when you want full execution from wake to sleep.</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="band-well" aria-labelledby="editor-heading">
+      <div class="container split-grid">
+        <div class="split-copy">
+          <h2 id="editor-heading">Plan your routine in seconds.</h2>
+          <p>Every block is editable straight from the main schedule with quick templates, fifteen-minute steppers, and optional device notifications.</p>
+          <table class="spec-table">
+            <tbody>
+              <tr>
+                <th scope="row">Quick templates</th>
+                <td>Workout, Deep Work, Study, Walk, Hydrate, and Sleep Prep.</td>
+              </tr>
+              <tr>
+                <th scope="row">Block frequency</th>
+                <td>Repeat automatically as a daily routine or schedule for one specific day.</td>
+              </tr>
+              <tr>
+                <th scope="row">Local reminders</th>
+                <td>Optional Android notifications scheduled directly on your phone.</td>
+              </tr>
+              <tr>
+                <th scope="row">Data privacy</th>
+                <td>Stored locally on your device with no sign-up, no tracking, and no ads.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="split-media">
+          <figure class="capture-shot">
+            <img
+              src="./site/img/screen-add.png"
+              alt="BETTER schedule editor sheet showing quick templates, start time steppers, and duration selector"
+              width="540"
+              height="1170"
+            />
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-close" id="download" aria-labelledby="download-heading">
+      <div class="container">
+        <div class="close-panel">
+          <div class="close-panel-copy">
+            <div class="close-brand-row">
+              <img class="close-brand-logo" src="./site/img/app-icon.png" alt="BETTER Android app icon" width="64" height="64" />
+              <span class="wordmark wordmark-light">BETTER</span>
+            </div>
+            <h2 id="download-heading">Start becoming better on Android.</h2>
+            <p>Free, offline-first, and built for daily consistency. Install BETTER on Android 7.0 or newer with no account required.</p>
+            <p class="close-panel-meta">Android package: com.raianvallejo.projectbetter</p>
+          </div>
+
+          <div class="close-panel-actions">
+            <a class="btn-outline-dark" href="https://play.google.com/store/apps/details?id=com.raianvallejo.projectbetter" rel="noopener noreferrer">Get BETTER on Google Play</a>
+            <a class="text-action text-action-light" href="https://github.com/Ranled/project_better" rel="noopener noreferrer">View source on GitHub</a>
+            <a class="text-action text-action-light" href="./privacy.html">Read Google Play privacy policy</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-mast">
+      <div class="footer-brand">
+        <span class="footer-wordmark">BETTER</span>
+        <p class="footer-note">Built by Raian Lee D. Vallejo for Android (com.raianvallejo.projectbetter).</p>
+      </div>
+      <nav class="footer-nav" aria-label="Footer">
+        <a href="./index.html">Home</a>
+        <a href="./privacy.html">Privacy policy</a>
+        <a href="https://github.com/Ranled/project_better" rel="noopener noreferrer">GitHub</a>
+        <a href="mailto:vallejoraianlee@gmail.com">Support</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var tabs = document.querySelectorAll('.stage-tab');
+      var screens = document.querySelectorAll('.device-screen');
+      tabs.forEach(function (tab) {
+        tab.addEventListener('click', function () {
+          var targetId = tab.getAttribute('data-screen');
+          tabs.forEach(function (btn) {
+            btn.setAttribute('aria-selected', btn === tab ? 'true' : 'false');
+          });
+          screens.forEach(function (img) {
+            img.classList.toggle('is-active', img.id === targetId);
+          });
+        });
+      });
+    })();
+  </script>
+</body>
+</html>

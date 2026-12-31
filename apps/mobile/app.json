@@ -1,0 +1,50 @@
+{
+  "expo": {
+    "name": "BETTER",
+    "slug": "project-better",
+    "version": "2.0.0",
+    "orientation": "portrait",
+    "scheme": "projectbetter",
+    "userInterfaceStyle": "light",
+    "icon": "./assets/icon.png",
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#010C28"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.raianvallejo.projectbetter"
+    },
+    "android": {
+      "package": "com.raianvallejo.projectbetter",
+      "versionCode": 1,
+      "backgroundColor": "#F4F6FB",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#010C28"
+      },
+      "permissions": [
+        "POST_NOTIFICATIONS",
+        "VIBRATE"
+      ]
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-notifications",
+        {
+          "icon": "./assets/notification-icon.png",
+          "color": "#003AA8"
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": false
+    },
+    "extra": {
+      "author": "Raian Lee D. Vallejo",
+      "brandTitle": "PROJECT BETTER by Raian Lee D. Vallejo"
+    }
+  }
+}

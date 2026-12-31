@@ -1,0 +1,41 @@
+{
+  "name": "@project-better/mobile",
+  "version": "1.0.0",
+  "private": true,
+  "main": "expo-router/entry",
+  "description": "PROJECT BETTER by Raian Lee D. Vallejo — Android-first cross-platform mobile app",
+  "author": "Raian Lee D. Vallejo",
+  "scripts": {
+    "start": "expo start",
+    "android": "expo run:android",
+    "export:android": "expo export --platform android",
+    "typecheck": "tsc --noEmit",
+    "doctor": "npx expo-doctor"
+  },
+  "dependencies": {
+    "@expo/vector-icons": "^15.0.0",
+    "@project-better/core": "*",
+    "@react-native-async-storage/async-storage": "2.2.0",
+    "expo": "~58.1.0",
+    "expo-constants": "~58.0.16",
+    "expo-document-picker": "*",
+    "expo-file-system": "~58.0.15",
+    "expo-haptics": "*",
+    "expo-linking": "~58.0.17",
+    "expo-notifications": "*",
+    "expo-router": "~58.0.33",
+    "expo-sharing": "*",
+    "expo-splash-screen": "*",
+    "expo-status-bar": "*",
+    "expo-system-ui": "*",
+    "react": "19.3.0",
+    "react-native": "0.88.1",
+    "react-native-safe-area-context": "*",
+    "react-native-screens": "*",
+    "react-native-svg": "15.16.0"
+  },
+  "devDependencies": {
+    "@types/react": "~19.3.0",
+    "typescript": "~6.0.3"
+  }
+}
